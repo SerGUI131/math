@@ -1,0 +1,359 @@
+/* Подключение шрифтов */
+@import url('https://googleapis.com');
+@import url('https://googleapis.com');
+
+/* Применение шрифтов */
+body {
+  font-family: "Playfair Display", serif;
+  background-color: rgb(214, 247, 251);
+  margin: 0;
+}
+
+header,
+h1,
+h2 {
+  font-family: "Oswald", sans-serif;
+}
+
+/* Таблица работаем круглосуточно */
+table,
+th,
+td {
+  border: 2px solid black;
+  border-collapse: collapse;
+}
+
+caption {
+  font-size: x-large;
+}
+
+.footer {
+  background-color: white;
+  padding: 1rem;
+  margin-top: 1rem;
+  text-indent: 0;
+}
+
+.firstyear {
+  text-align: center;
+  background-color: white;
+}
+
+.season-img {
+  width: 50%;
+}
+
+/* Страница главная */
+.elementsmori {
+  margin: 0 475px;
+}
+
+.cabinet {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(97, 117, 153);
+}
+
+.cabinetimg {
+  width: 50%;
+  height: 50%;
+  position: relative;
+  filter: blur(3px);
+}
+
+.Name {
+  font-size: 40px;
+  color: white;
+  text-shadow: 4px 4px 4px black;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 2rem;
+  position: absolute;
+  top: 50%;
+  padding: 0.5rem;
+}
+
+.logo {
+  width: 15%;
+  height: 20%;
+  position: absolute;
+  top: 20%;
+}
+
+/* Работники */
+.block {
+  background-color: steelblue;
+  padding: 2.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.worker {
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+}
+
+.WorkerElement {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  text-align: center;
+}
+
+.workerName {
+  font-size: 20px;
+  color: white;
+  text-shadow: 3px 3px 3px black;
+  font-family: "Oswald", sans-serif;
+}
+
+.WorkerTitle {
+  font-size: 16px;
+  text-shadow: 2px 2px 2px black;
+  color: darkgray;
+}
+
+/* Кнопки меню */
+.mbtn {
+  background-color: steelblue;
+  text-decoration: none;
+  padding: 2rem;
+  color: white;
+  font-size: 20px;
+}
+
+.mbtn:hover {
+  background-color: royalblue;
+}
+
+.headercolor {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  display: flex;
+  justify-content: center;
+  background-color: steelblue;
+}
+
+/* Главный текст */
+.maintext {
+  font-size: 20px;
+  text-align: justify;
+}
+
+.Shadow {
+  text-shadow: 2px 2px 2px gray;
+}
+
+/* Страница услуги */
+.services {
+  background-color: white;
+  border-radius: 15px;
+  padding: 1rem;
+  column-count: 3;
+}
+
+.servbackground {
+  background-color: steelblue;
+  color: white;
+  font-size: 20px;
+  padding: 2rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 2px dimgray;
+}
+
+/* Страница контакты grid */
+.contacts {
+  background-color: white;
+  border-radius: 15px;
+  display: grid;
+  grid-template-columns: repeat(3, 32%);
+  gap: 20px;
+  padding: 1rem;
+  justify-content: center;
+}
+
+.contbackground {
+  background-color: steelblue;
+  border-radius: 5px;
+  color: white;
+  text-shadow: 2px 2px 2px dimgray;
+  font-size: 20px;
+  padding: 1rem;
+}
+
+/* Регистрация и вход */
+.Sbtn {
+  display: flex;
+  justify-content: right;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+.inputlogin {
+  width: 100%;
+  box-sizing: border-box;
+  accent-color: royalblue;
+  padding: 2rem 10rem;
+  background-color: lightblue;
+  border-radius: 0 0 1rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.ilp {
+  background-color: white;
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  border-radius: 15px;
+  border-color: turquoise;
+}
+
+.regbtn {
+  background-color: white;
+  margin-bottom: 1rem;
+  padding: 1rem 2rem;
+  border-radius: 15px;
+}
+
+.billbox {
+  margin-bottom: 1rem;
+  width: 20px;
+  height: 20px;
+}
+
+/* Кнопка показать ещё */
+.showmore {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  border-color: darkgrey;
+}
+
+.olli {
+  font-size: 125%;
+}
+
+.vkcomments {
+  margin-top: 1rem;
+}
+
+.schedule {
+  list-style-type: none;
+}
+
+p {
+  text-indent: 1.25cm;
+}
+
+/* Другое */
+.video {
+  display: flex;
+  justify-content: center;
+}
+
+.rutube-video {
+  border: 0;
+}
+
+.google-map {
+  border: 0;
+}
+
+/* Адаптация под телефон */
+@media (max-width: 765px) {
+  caption {
+    font-size: xx-large;
+  }
+
+  .footer {
+    padding: 1rem;
+    border-radius: 10px;
+    margin-top: 1rem;
+    text-indent: 0;
+  }
+
+  .firstyear {
+    text-align: center;
+  }
+
+  .cabinet {
+    display: flex;
+    justify-content: center;
+  }
+
+  .cabinetimg {
+    width: 60%;
+    height: 60%;
+    position: relative;
+  }
+
+  .Name {
+    font-size: 30px;
+    border-radius: 2rem;
+    top: 25%;
+    padding: 0.5rem;
+  }
+
+  .logo {
+    width: 15%;
+    height: 9%;
+    top: 15%;
+  }
+
+  .maintext {
+    font-size: 25px;
+    text-align: justify;
+    margin: 0;
+  }
+
+  .elementsmori {
+    margin: 0 15px;
+  }
+
+  .mbtn {
+    text-decoration: none;
+    padding: 2rem;
+    font-size: 20px;
+  }
+
+  .headercolor {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+
+  .block {
+    padding: 1rem;
+  }
+
+  .worker {
+    width: 150px;
+    height: 150px;
+  }
+
+  .WorkerElement {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    text-align: center;
+  }
+
+  .workerName {
+    font-size: 25px;
+  }
+
+  .WorkerTitle {
+    font-size: 14px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-size: 35px;
+  }
+}
+
